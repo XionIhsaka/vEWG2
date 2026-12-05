@@ -1,7 +1,10 @@
 {
-    "updated_at": "2026-12-04 20:07:00",
-    "total": 2117,
+    "updated_at": "2026-12-05 05:19:19",
+    "total": 2116,
     "pilots": [
+        {
+            "pilot_id": "EWG8156"
+        },
         {
             "pilot_id": "EWG8155"
         },
@@ -4302,9 +4305,6 @@
             "pilot_id": "EWG6110"
         },
         {
-            "pilot_id": "EWG6109"
-        },
-        {
             "pilot_id": "EWG6108"
         },
         {
@@ -4870,9 +4870,6 @@
         },
         {
             "pilot_id": "EWG5319"
-        },
-        {
-            "pilot_id": "EWG5318"
         },
         {
             "pilot_id": "EWG5310"
