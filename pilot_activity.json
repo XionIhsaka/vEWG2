@@ -1,7 +1,10 @@
 {
-    "updated_at": "2026-12-11 08:45:53",
-    "total": 2130,
+    "updated_at": "2026-12-12 04:50:17",
+    "total": 2131,
     "pilots": [
+        {
+            "pilot_id": "EWG8182"
+        },
         {
             "pilot_id": "EWG8181"
         },
@@ -3546,9 +3549,6 @@
             "pilot_id": "EWG6896"
         },
         {
-            "pilot_id": "EWG6895"
-        },
-        {
             "pilot_id": "EWG6893"
         },
         {
@@ -5142,9 +5142,6 @@
             "pilot_id": "EWG4930"
         },
         {
-            "pilot_id": "EWG4927"
-        },
-        {
             "pilot_id": "EWG4916"
         },
         {
@@ -5293,6 +5290,9 @@
         },
         {
             "pilot_id": "EWG4650"
+        },
+        {
+            "pilot_id": "EWG4646"
         },
         {
             "pilot_id": "EWG4644"
@@ -5548,6 +5548,9 @@
         },
         {
             "pilot_id": "EWG4051"
+        },
+        {
+            "pilot_id": "EWG4041"
         },
         {
             "pilot_id": "EWG4032"
